@@ -14,10 +14,10 @@
 \setlist[enumerate]{leftmargin=0em, itemindent=4em}
 
 %
-\newcommand{\const}{ \text{const}}
-\renewcommand{\Re}{ \text{Re}}
-\renewcommand{\Im}{ \text{Im}}
-\newcommand{\M}{ \text{M} }
+\newcommand{\const}{ \mathrm{const}}
+\renewcommand{\Re}{ \mathrm{Re}}
+\renewcommand{\Im}{ \mathrm{Im}}
+\newcommand{\M}{ \mathrm{M} }
 
 \lstdefinelanguage{Renhanced}%
 {keywords={abbreviate,abline,abs,acos,acosh,action,add1,add,%
@@ -287,7 +287,9 @@
 
 %%% Русская традиция начертания математических функций (на случай копирования из зарубежных источников)
 \renewcommand{\tan}{\operatorname{tg}}
+\newcommand{\atan}{\operatorname{arctg}}
 \renewcommand{\cot}{\operatorname{ctg}}
+\newcommand{\acot}{\operatorname{arcctg}}
 \renewcommand{\csc}{\operatorname{cosec}}
 
 %%% Русская традиция начертания греческих букв (греческие буквы вертикальные, через пакет upgreek)
