@@ -55,15 +55,15 @@
 Для характеристики вентилятора используются следующие параметры:
 \begin{itemize}
 	\item[]	коэффициент давления
-\begin{equation}
+\begin{equation}\label{eq:gost:psi}
 	\psi = \frac{2p_{\nu}}{\rho \, U_\text{к}^2};
 \end{equation}
 	\item[] коэффициент теоретического давления
-\begin{equation}
+\begin{equation}\label{eq:gost:psi_t}
 	\psi_{\text{т}} = \frac{2N}{Q \rho U_\text{к}^2};
 \end{equation}
 	\item[] коэффициент полезного действия
-\begin{equation}
+\begin{equation}\label{eq:gost:eta}
 	\eta = \frac{\psi}{\psi_\text{т}};
 \end{equation}
 	\item[] коэффициент осевой скорости
@@ -143,7 +143,7 @@
 \begin{eqexpl}
 \item{\(\rho^{*}_0\)} полная плотность при входе в~компрессор, кг/м\textsuperscript{3}.
 \end{eqexpl}
-Раскладывая выражение (\ref{eq:H_ad_p}) в ряд Маклорена относительно \(p_{\nu}\) и отбрасывая члены  порядка малости \(O(p_{\nu}^3)\):
+Раскладывая выражение (\ref{eq:H_ad_p}) в ряд Маклорена относительно \(p_{\nu}\) и отбрасывая члены  порядка малости от \(O(p_{\nu}^3)\):
 \begin{equation}\label{eq:H_ad_aprox}
 	H_\text{ад} \approx \frac{p_{\nu}}{\rho^{*}_0} \left(1 - \frac{p_{\nu}}{2\kappa p^{*}_0} \right)\!.
 \end{equation}
