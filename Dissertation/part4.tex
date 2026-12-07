@@ -13,7 +13,7 @@
 	\item Итеративное решение системы алгебраических уравнений.
 \end{enumerate}
 
-\subsection{Основные уравнения}
+\subsection{Основные уравнения}\label{sec:RANS}
 При моделировании течения используются следующие уравнения:
 
 Уравнение неразрывности:
@@ -59,8 +59,8 @@
 Уравнение сохранения количества движения:
 \begin{subequations}
 	\begin{gather}
-		\frac{\partial(\rho V_i)}{\partial t}+\nabla\cdot(\rho V_i \vec{V}) = -\frac{\partial p}{\partial x}~+ \nabla\cdot(\mu \nabla V) + \left[ -\frac{\partial(\rho \overline{v_i'^{2}})}{\partial x}~-\frac{\partial(\rho \overline{v_i'v_j'})}{\partial y}~-\frac{\partial(\rho \overline{v_i'v_k'})}{\partial z}~ \right], \\
-		\frac{\partial(\rho V_j)}{\partial t}+\nabla\cdot(\rho V_j \vec{V}) = -\frac{\partial p}{\partial y}~+ \nabla\cdot(\mu \nabla V_j) + \left[ -\frac{\partial(\rho \overline{v_i'v_j'})}{\partial x}~-\frac{\partial(\rho\overline{v_j'^2})}{\partial y}~-\frac{\partial(\rho \overline{v_i'v_k'})}{\partial z}~ \right], \\
+		\frac{\partial(\rho V_i)}{\partial t}+\nabla\cdot(\rho V_i \vec{V}) = -\frac{\partial p}{\partial x}~+ \nabla\cdot(\mu \nabla V) + \left[ -\frac{\partial(\rho \overline{v_i'^{2}})}{\partial x}~-\frac{\partial(\rho \overline{v_i'v_j'})}{\partial y}~-\frac{\partial(\rho \overline{v_i'v_k'})}{\partial z}~ \right]\!, \\
+		\frac{\partial(\rho V_j)}{\partial t}+\nabla\cdot(\rho V_j \vec{V}) = -\frac{\partial p}{\partial y}~+ \nabla\cdot(\mu \nabla V_j) + \left[ -\frac{\partial(\rho \overline{v_i'v_j'})}{\partial x}~-\frac{\partial(\rho\overline{v_j'^2})}{\partial y}~-\frac{\partial(\rho \overline{v_i'v_k'})}{\partial z}~ \right]\!, \\
 		\frac{\partial(\rho V_k)}{\partial t}+\nabla\cdot(\rho V_k \vec{V}) = -\frac{\partial p}{\partial z}~+ \nabla\cdot(\mu \nabla V_k) + \left[ -\frac{\partial(\rho \overline{v_i'v_k'})}{\partial x}~-\frac{\partial(\rho \overline{v_j'v_k'})}{\partial y}~-\frac{\partial(\rho \overline{v_k'^2})}{\partial z}~ \right]\!,
 	\end{gather}
 \end{subequations}
@@ -657,7 +657,7 @@ L = \frac{\xi_1}{\xi}L_1 + \ln \frac{w(\xi)}{w_1} + \frac{1}{\xi} \int_{\xi_1}^{
 	\begin{center}
 		\caption{Расчётные параметры элементарных ступеней}
 		\label{tab:el_stage}
-		\begin{tabular}{l||c|c|c|c}
+		\begin{tabular}{l|c||c|c|c}
             Вариант ступени & \textnumero & 1 (исходный) & 2 & 3 \\
 			\hline
 			Коэффициент расхода за СА & \(\bar{c}_{3a}\) & 0,5 & 0,7 & 0,9 \\
@@ -689,7 +689,7 @@ L = \frac{\xi_1}{\xi}L_1 + \ln \frac{w(\xi)}{w_1} + \frac{1}{\xi} \int_{\xi_1}^{
 
 КПД рабочего колеса \(\eta _{РК}\) определялся по напору колеса \(H_\text{РК}\):
 \begin{equation}
-	\eta _\text{РК}=1-\frac{\Delta H_\text{РК}}{H_\text{т}}
+	\eta _\text{РК}=1-\frac{\Delta H_\text{РК}}{H_\text{т}},
 \end{equation}
 \begin{eqexpl}[13mm]
 \item{\(\Delta H_\text{РК}\)}[=]\(H_\text{т}-H_\text{РК}\) "--- потери напора в~РК.
@@ -845,7 +845,7 @@ Cужение площади проточной части равномерно 
 
 \begin{figure}[htb]
 	\centering
-	\includegraphics[]{ch4/oblast_mf}
+	\includegraphics[]{ch2/oblast_mf}
 	\caption{Границы расчётных параметров вентиляторов с~различными относительными формами меридионального сечения.}
 	\label{fig:obl_mf}
 \end{figure}

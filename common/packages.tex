@@ -113,7 +113,8 @@
 %%% Цвета %%%
 \ifpresentation
 \else
-    \usepackage[dvipsnames, table, hyperref]{xcolor} % Совместимо с tikz
+    \usepackage[dvipsnames, table]{xcolor} % Совместимо с tikz
+    \usepackage{hyperref}
 \fi
 
 %%% Таблицы %%%
@@ -136,7 +137,7 @@
 \usepackage{threeparttable}      % автоматический подгон ширины подписи таблицы
 
 %%% Общее форматирование
-\usepackage{soulutf8}% Поддержка переносоустойчивых подчёркиваний и зачёркиваний
+\usepackage{soul}% Поддержка переносоустойчивых подчёркиваний и зачёркиваний
 \usepackage{icomma}  % Запятая в десятичных дробях
 
 %%% Оптимизация расстановки переносов и длины последней строки абзаца
