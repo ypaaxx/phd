@@ -137,7 +137,7 @@
 
 #### Наименование списков и подсписков литературы
 
-Может потребоваться изменить наименование списка\подсписка литературы. Например, с наименования по-умолчанию "В изданиях из списка ВАК РФ" на "Статьи в рецензируемых научных изданиях, рекомендованных для защиты в диссертационном совете МГУ по специальности". Для этого достаточно отредоактировать следующие строки в файле [common/newnames.tex](https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/blob/master/common/newnames.tex):
+Может потребоваться изменить наименование списка\подсписка литературы. Например, с наименования по-умолчанию "В изданиях из списка ВАК РФ" на "Статьи в рецензируемых научных изданиях, рекомендованных для защиты в диссертационном совете МГУ по специальности". Для этого достаточно отредактировать следующие строки в файле [common/newnames.tex](https://github.com/AndreyAkinshin/Russian-Phd-LaTeX-Dissertation-Template/blob/master/common/newnames.tex):
 
 ```tex
 %%% Заголовки библиографии:
@@ -303,7 +303,7 @@ bibtex8.exe -B -c utf8cyrillic.csf %
 bibtex8.exe -B -c utf8cyrillic.csf dissertation.aux
 ```
 
-Если выводится в ошибка
+Если выводится ошибка
 ```bash
 I found no \citation commands---while reading file dissertation.aux
 ```

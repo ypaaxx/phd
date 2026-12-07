@@ -37,7 +37,7 @@ eps->pdf](http://www.ctan.org/tex-archive/support/epstopdf/?action=/tex-archive/
 * Нормативные документы и формы документов для подачи диссертации (формы, образцы, перечни журналов и т.п.)
   * ВАК: [нормативно-справочная информация](http://arhvak.minobrnauki.gov.ru/web/guest/7)
   * МГУ: [полный перечень документов на сайте Истина](https://istina.msu.ru/dissertation_councils/by_organization/214524/documents/) и [на сайте "Диссертационные советы" МГУ](https://www.msu.ru/science/dis-sov1.html).
-  * СПбГУ: [на странице "Диссертационные советы" СПбГУ](https://disser.spbu.ru/dissertatsionnye-sovety-spbgu/normativnye-dokumenty.html) и на странице [на странице "Документы для представления диссертации к защите"](https://disser.spbu.ru/dissertatsionnye-sovety-spbgu/dokumenty-dlya-predstavleniya-dissertatsii-k-zashchite.html). Раздел ["Документы"](https://spbu.ru/openuniversity/documents) открытого университета.
+  * СПбГУ: [на странице "Диссертационные советы" СПбГУ](https://disser.spbu.ru/dissertatsionnye-sovety-spbgu/normativnye-dokumenty.html) и [на странице "Документы для представления диссертации к защите"](https://disser.spbu.ru/dissertatsionnye-sovety-spbgu/dokumenty-dlya-predstavleniya-dissertatsii-k-zashchite.html). Раздел ["Документы"](https://spbu.ru/openuniversity/documents) открытого университета.
 * Положения о присуждении ученых степеней
   * [Положение о присуждении ученых степеней](http://www.consultant.ru/document/cons_doc_LAW_152458/) (с сайта
 КонсультантПлюс)
